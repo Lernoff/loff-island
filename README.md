@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/Lernoff/island/releases/download/v0.5.3/LOFF-0.5.3-win64.zip">Скачать LOFF 0.5.3 для Windows x64</a></strong>
+  <strong><a href="https://github.com/Lernoff/island/releases/download/v0.5.4/LOFF-0.5.4-win64.zip">Скачать LOFF 0.5.4 для Windows x64</a></strong>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/island/releases/tag/v0.5.3">Что нового</a>
+  <a href="https://github.com/Lernoff/island/releases/tag/v0.5.4">Что нового</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/island/releases">Все версии</a>
 </p>
@@ -31,11 +31,11 @@
 
 **Прочитать сообщение.** Для Telegram, Discord и других приложений можно выбрать карточку с текстом, короткий световой сигнал или тишину. По умолчанию включён свет. В списке уведомлений есть отдельный фильтр для Discord.
 
-**Вернуть скопированную ссылку.** Нажмите <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>V</kbd>, откройте «Ссылки» и выберите адрес. Кнопка «Без меток» уберёт рекламные параметры при копировании. История хранит до 30 записей в памяти до выхода из LOFF.
+**Вернуть скопированную ссылку.** Нажмите <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>V</kbd>, откройте «Ссылки» и выберите адрес. Кнопка «Без меток» уберёт рекламные параметры при копировании. Кнопку буфера можно скрыть в разделе «Островок». Сочетание клавиш продолжит работать. История хранит до 30 записей в памяти до выхода из LOFF.
 
 ## Первый запуск
 
-1. [Скачайте ZIP](https://github.com/Lernoff/island/releases/download/v0.5.3/LOFF-0.5.3-win64.zip) и распакуйте в постоянную папку, доступную для записи.
+1. [Скачайте ZIP](https://github.com/Lernoff/island/releases/download/v0.5.4/LOFF-0.5.4-win64.zip) и распакуйте в постоянную папку, доступную для записи.
 2. Запустите **LOFF.exe**. Установка не требуется. Программа не подписана, поэтому Windows может показать предупреждение.
 3. Нажмите <kbd>Win</kbd> и выберите приложение. Правый щелчок по свободному месту островка откроет настройки.
 
