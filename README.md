@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/Lernoff/island/releases/download/v0.6.3/LOFF-0.6.3-win64.zip">Скачать LOFF 0.6.3 для Windows x64</a></strong>
+  <strong><a href="https://github.com/Lernoff/loff-tablet/releases/download/v0.6.4/LOFF-0.6.4-win64.zip">Скачать LOFF 0.6.4 для Windows x64</a></strong>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/island/releases/tag/v0.6.3">Что нового</a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v0.6.4">Что нового</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/island/releases">Все версии</a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases">Все версии</a>
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 
 ## Первый запуск
 
-1. [Скачайте ZIP](https://github.com/Lernoff/island/releases/download/v0.6.3/LOFF-0.6.3-win64.zip) и распакуйте в постоянную папку, доступную для записи.
+1. [Скачайте ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v0.6.4/LOFF-0.6.4-win64.zip) и распакуйте в постоянную папку, доступную для записи.
 2. Запустите **LOFF.exe**. Установка не требуется. Программа не подписана, поэтому Windows может показать предупреждение.
 3. Нажмите <kbd>Win</kbd> и выберите приложение. Правый щелчок по свободному месту островка откроет настройки.
 
