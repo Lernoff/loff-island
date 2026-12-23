@@ -1,0 +1,85 @@
+/* The first screen is the desktop: LOFF hangs from its top edge, as it does in Windows. */
+:root { color-scheme: dark; --deep: #111b48; --pale: #e9e8fb; --ink: #141a3c; --lilac: #c3bdff; --line: #ffffff2e; }
+* { box-sizing: border-box; min-width: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--deep); color: #fff; font: 17px/1.55 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; overflow-x: clip; }
+h1, h2, p, dl, dd, ol, figure { margin: 0; }
+h1, h2 { font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; font-weight: 600; text-wrap: balance; }
+h1 { font-size: clamp(36px, 4.3vw, 56px); line-height: 1.07; letter-spacing: -.02em; }
+h1 span { white-space: nowrap; }
+h2 { font-size: clamp(27px, 2.8vw, 36px); line-height: 1.15; letter-spacing: -.012em; }
+img, video { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+:focus-visible { outline: 2px solid var(--lilac); outline-offset: 3px; }
+kbd { font: inherit; font-size: .88em; padding: .06em .42em .1em; border: 1px solid currentColor; border-radius: 6px; white-space: nowrap; }
+.wide { max-width: 1240px; margin: auto; padding-inline: max(20px, 4vw); }
+
+.desk { background: linear-gradient(#111b4800 78%, var(--deep)), #3a4388 url(media/desk.webp) 50% 100% / cover no-repeat; }
+.desk .wide { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 600px); gap: 24px; min-height: min(100svh, 760px); }
+.isle { grid-column: 2; grid-row: 1; position: relative; align-self: start; }
+.isle img, .isle video { width: 100%; }
+.word { grid-column: 1; grid-row: 1; align-self: center; padding-block: 48px; }
+.lead { margin-top: 20px; font-size: 19px; line-height: 1.5; max-width: 30em; }
+.acts { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 30px; }
+.get { display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border-radius: 26px; background: #fff; color: var(--ink); font-weight: 600; text-decoration: none; }
+.get:hover { background: var(--pale); }
+.git { display: inline-flex; align-items: center; min-height: 44px; }
+.fits { margin-top: 22px; font-size: 15px; max-width: 30em; }
+
+.hold { position: absolute; right: 12px; bottom: 12px; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 50%; background: #0c0e1ccc; cursor: pointer; }
+.hold::before { content: ""; position: absolute; inset: 14px 15px; border: solid #fff; border-width: 0 4px; }
+.hold.off::before { inset: 13px 13px 13px 17px; border: 0; background: #fff; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.isle .hold { right: 0; bottom: 0; }
+/* The island lands on the right edge in this clip. */
+.right .hold { right: auto; left: 12px; }
+
+.deep { background: var(--deep); }
+.show { display: grid; align-items: center; gap: clamp(28px, 5vw, 72px); padding-block: clamp(48px, 7vw, 96px); }
+.left { grid-template-columns: minmax(0, 13fr) minmax(0, 9fr); }
+.right { grid-template-columns: minmax(0, 9fr) minmax(0, 15fr); padding-top: 0; }
+.right .clip { order: 2; }
+.show p { margin-top: 16px; max-width: 34em; color: #dcdcf4; }
+.clip { position: relative; }
+.clip video { width: 100%; border-radius: 18px; }
+
+.more { padding-block: 0 clamp(56px, 8vw, 104px); }
+.more dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 clamp(24px, 4vw, 56px); margin-top: 28px; }
+.more div { border-top: 1px solid var(--line); padding-block: 20px 30px; }
+dt { font-weight: 600; font-size: 19px; line-height: 1.3; }
+dd { margin-top: 8px; }
+.more dd { color: #dcdcf4; }
+
+.pale { background: var(--pale); color: var(--ink); }
+.pale :focus-visible { outline-color: var(--ink); }
+.run { display: grid; grid-template-columns: minmax(0, 13fr) minmax(0, 8fr); gap: clamp(32px, 6vw, 88px); align-items: end; padding-block: clamp(52px, 7vw, 92px); }
+.run ol { margin-top: 24px; padding: 0; list-style: none; counter-reset: n; }
+.run li { counter-increment: n; display: grid; grid-template-columns: 44px minmax(0, 1fr); padding-block: 14px; border-top: 1px solid #141a3c2e; }
+.run li::before { content: counter(n); font-weight: 600; }
+.run li { grid-auto-flow: row; }
+.load { font-size: 16px; }
+.load strong { display: block; font: 600 clamp(56px, 8vw, 104px)/1 "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; letter-spacing: -.035em; margin-bottom: 12px; white-space: nowrap; color: #4a43a8; }
+.ask { padding-bottom: clamp(56px, 8vw, 100px); }
+.ask dl { columns: 2; column-gap: clamp(32px, 6vw, 88px); margin-top: 24px; }
+.ask div { break-inside: avoid; border-top: 1px solid #141a3c2e; padding-block: 18px 26px; }
+
+footer { font-size: 15px; }
+footer .wide { padding-block: 36px 44px; }
+footer nav { display: flex; flex-wrap: wrap; gap: 4px 28px; }
+footer nav a { display: inline-flex; align-items: center; min-height: 44px; }
+footer p { margin-top: 10px; color: #dcdcf4; }
+
+@media (max-width: 1000px) {
+  .desk .wide { grid-template-columns: minmax(0, 1fr); gap: 0; min-height: 0; }
+  .isle, .word { grid-column: 1; grid-row: auto; }
+  .isle { width: min(100%, 560px); margin-inline: auto; }
+  .word { padding-block: 20px 56px; }
+  .left, .right { grid-template-columns: minmax(0, 1fr); }
+  .right .clip { order: 0; }
+  .more dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .run { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  .more dl { grid-template-columns: minmax(0, 1fr); }
+  .ask dl { columns: 1; }
+  .get { width: 100%; justify-content: center; }
+}
