@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/Lernoff/loff-tablet/releases/download/v0.7.2/LOFF-0.7.2-win64.zip">Скачать LOFF 0.7.2 для Windows x64</a></strong>
+  <strong><a href="https://github.com/Lernoff/loff-tablet/releases/download/v0.8.0/LOFF-0.8-win64.zip">Скачать LOFF 0.8 для Windows x64</a></strong>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v0.7.2">Что нового</a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v0.8.0">Что нового</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases">Все версии</a>
 </p>
@@ -25,7 +25,7 @@
 
 ## Первый запуск
 
-1. [Скачайте ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v0.7.2/LOFF-0.7.2-win64.zip) и распакуйте в постоянную папку, доступную для записи.
+1. [Скачайте ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v0.8.0/LOFF-0.8-win64.zip) и распакуйте в постоянную папку, доступную для записи.
 2. Запустите **LOFF.exe**. Установка не требуется. Программа не подписана, поэтому Windows может показать предупреждение.
 3. Нажмите <kbd>Win</kbd> и выберите приложение. Настройки открывает шестерёнка в раскрытой панели.
 
@@ -56,7 +56,7 @@ LOFF также читает список чатов в окне Telegram Deskto
 <details>
 <summary><strong>Как обновиться</strong></summary>
 
-Откройте «Система» → «Проверить обновления» → «Обновить сейчас». LOFF сверяет контрольную сумму файла перед заменой. Предыдущая сборка остаётся в `backup\LOFF.prev.exe`. Автообновление можно отключить в разделе «Система».
+Откройте «Система» и на строке «Обновления» нажмите «Проверить», затем «Обновить». LOFF сверяет контрольную сумму файла перед заменой. Предыдущая сборка остаётся в `backup\LOFF.prev.exe`. Автообновление можно отключить в разделе «Система».
 
 </details>
 
