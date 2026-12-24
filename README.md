@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/Lernoff/loff-tablet/releases/download/v0.8.0/LOFF-0.8-win64.zip">Скачать LOFF 0.8 для Windows x64</a></strong>
+  <strong><a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.0.0/LOFF-1.0-win64.zip">Скачать LOFF 1.0 для Windows x64</a></strong>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v0.8.0">Что нового</a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.0.0">Что нового</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases">Все версии</a>
 </p>
@@ -24,11 +24,20 @@
 
 ## Первый запуск
 
-1. [Скачайте ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v0.8.0/LOFF-0.8-win64.zip) и распакуйте в постоянную папку, доступную для записи.
-2. Запустите **LOFF.exe**. Установка не требуется. Программа не подписана, поэтому Windows может показать предупреждение.
-3. Нажмите <kbd>Win</kbd> и выберите приложение. Настройки открывает шестерёнка в раскрытой панели.
+1. [Скачайте ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.0.0/LOFF-1.0-win64.zip) и распакуйте в постоянную папку, доступную для записи.
+2. Запустите **LOFF.exe**. Программа не подписана, поэтому Windows может показать предупреждение.
+3. Нажмите <kbd>Win</kbd> и выберите приложение. Островок сам покажет главное, а в конце предложит установиться. Это по желанию, прав администратора не нужно.
 
-Подходит для Windows 10 версии 1809 и новее и Windows 11, x64. Штатная панель задач при первом запуске остаётся на месте.
+Подходит для Windows 10 версии 1809 и новее и Windows 11, x64. При первом запуске панель задач Windows уходит, её возвращает <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd>. Настройки открывает шестерёнка в раскрытой панели.
+
+<details>
+<summary><strong>Как искать по экрану</strong></summary>
+
+Нажмите <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F</kbd> в любом окне. Экран замрёт. Щёлкните слово или обведите область, и LOFF предложит найти, открыть, скопировать или перевести выделенное. Работает с текстом, таблицами, картинками и QR-кодами.
+
+Текст читает Windows на вашем компьютере. Слова и картинка уходят в Google, только когда вы нажмёте «Найти» или «Перевести».
+
+</details>
 
 <details>
 <summary><strong>Как переместить островок и изменить его вид</strong></summary>
