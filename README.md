@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.1.0/LOFF-1.1-win64.zip">Download LOFF 1.1 for Windows x64</a></strong>
+  <strong><a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.1.1/LOFF-1.1.1-win64.zip">Download LOFF 1.1.1 for Windows x64</a></strong>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.1.0">What's new</a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.1.1">What's new</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases">All versions</a>
   &nbsp; · &nbsp;
@@ -26,7 +26,7 @@
 
 ## First start
 
-1. [Download the ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.1.0/LOFF-1.1-win64.zip) and unpack it to a permanent folder you can write to.
+1. [Download the ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.1.1/LOFF-1.1.1-win64.zip) and unpack it to a permanent folder you can write to.
 2. Run **LOFF.exe**. The program is not signed, so Windows may show a warning.
 3. Press <kbd>Win</kbd> and choose an app. The island shows the main things by itself, then offers to install and to open its settings. Both are up to you, and administrator rights are not needed.
 
