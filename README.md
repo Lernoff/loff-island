@@ -19,8 +19,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/loff.png">
-    <img src="./assets/loff-531b7531.gif" width="876" alt="The island opens into a panel with apps. A name is typed in the search, with a Google row under the app that was found. In the player the music of the last 24 hours is opened and hours are chosen on the chart. Then the island is made of glass in the settings, the clipboard is taken off it and its corners are changed. A message from Alice arrives in the new look, and the island is moved to the right edge and back to the top.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/loff-964fd5a2.png">
+    <img src="./assets/loff-964fd5a2.gif" width="876" alt="The Win key opens the island into a panel with apps. A name is typed at once and the apps that fit appear, with a Google row under them. In the settings the island is made matte, its corners are changed and a living background is turned on. A message from Alice arrives in the new look. Held at the lower edge of the screen, the island becomes a bar with apps, tray and volume; pulled away, it is an island at the top again.">
   </picture>
 </p>
 
