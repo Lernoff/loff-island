@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.1.0/LOFF-1.1-win64.zip">Скачать LOFF 1.1 для Windows x64</a></strong>
+  <strong><a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.1.1/LOFF-1.1.1-win64.zip">Скачать LOFF 1.1.1 для Windows x64</a></strong>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.1.0">Что нового</a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.1.1">Что нового</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases">Все версии</a>
   &nbsp; · &nbsp;
@@ -26,7 +26,7 @@
 
 ## Первый запуск
 
-1. [Скачайте ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.1.0/LOFF-1.1-win64.zip) и распакуйте в постоянную папку, доступную для записи.
+1. [Скачайте ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.1.1/LOFF-1.1.1-win64.zip) и распакуйте в постоянную папку, доступную для записи.
 2. Запустите **LOFF.exe**. Программа не подписана, поэтому Windows может показать предупреждение.
 3. Нажмите <kbd>Win</kbd> и выберите приложение. Островок сам покажет главное, затем предложит установиться и открыть настройки. И то и другое по желанию, прав администратора не нужно.
 
